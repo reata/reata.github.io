@@ -33,7 +33,7 @@
     "*.{json,css,md}": "prettier --write"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.9",
+    "@astrojs/react": "^7.1.10",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@fontsource/roboto": "^5.3.1",
@@ -41,7 +41,7 @@
     "@mui/icons-material": "^9.6.0",
     "@mui/lab": "^9.0.0-beta.11",
     "@mui/material": "^9.0.0",
-    "astro": "^7.4.14",
+    "astro": "^7.5.1",
     "nuqs": "^2.10.3",
     "prismjs": "^1.30.0",
     "react": "^19.3.1",
@@ -49,12 +49,12 @@
     "recharts": "^3.11.3"
   },
   "devDependencies": {
-    "@typescript-eslint/parser": "^8.75.0",
-    "eslint": "^10.16.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2"
   }
 }
